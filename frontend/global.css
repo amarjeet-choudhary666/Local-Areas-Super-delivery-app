@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background: #f5f6f2;
+  }
+
+  body {
+    color: #1c2924;
+    background: #f5f6f2;
+    font-family: "Inter_400Regular", Inter, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
